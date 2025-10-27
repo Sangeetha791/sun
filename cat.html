@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .sangee{
+            border: 2px solid black;
+            margin-left: 350px;
+            width: 600px;
+            height: 700px;
+            background-color: rgb(11, 11, 11);
+        }
+        .box{
+            width: 200px;
+            height:200px;
+            border: 1px solid black;
+            margin-left: 200px;
+            border-radius: 5%;
+            margin-top: 30px;
+            background-color: rgb(34,78,78);
+        }
+       
+        h1{
+            margin-left: 20px;
+            color: white;
+        }
+        .sa{
+            width: 70px;
+            height: 40px;
+            margin-left: 60px;
+            background-color: crimson;
+            font-size: 30px;
+            color: aliceblue;
+            border-radius: 15%;
+        }
+        .s{
+         width: 70px;
+            height: 40px;
+            margin-left: 60px;
+            background-color: green; 
+              font-size: 30px;
+              color: aliceblue;
+              border-radius:15%;  
+        }
+    </style>
+</head>
+<body>
+    <div class="sangee" >
+
+       
+       
+<img id="bulb-on" src="bulb-on.png"  style="width:200px; height: 200px; margin-left: 200px;">
+
+<div>
+<img id="cat" src="cat.png"  class="cat-eyes-img.png" style="width:200px; height: 200px; margin-left: 200px;">
+</div>
+<div class="box">
+<h1 id="switchStatus"> switched on</h1>
+
+
+
+<button  id=" offSwitch" class="sa" onclick="switchoff()">OFF</button><br><br>
+<button id="switchOn()" class="s" onclick="switchon()">ON</button>
+
+</div>                                                                                                                              
+<script>
+    function switchoff(){
+        document.getElementById("bulb-on").src="bulb-off.png";
+        document.getElementById("cat").src="eyes.png";
+      
+       document.getElementById("SwitchStatus").textContant="Switch off";
+    }
+    function switchon(){
+          document.getElementById("bulb-on").src="bulb-on.png";
+       document.getElementById("cat").src="cat.png"; 
+        document.getElementById("SwitchStatus").textContant="Switch on";
+    }
+</script>
+    </div>
+</body>
+</html>
